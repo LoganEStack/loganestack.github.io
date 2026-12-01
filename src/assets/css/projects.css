@@ -1,19 +1,25 @@
-.content_project a.proj-featured,
-.content_project a.proj-card {
+.content_project .proj-featured,
+.content_project .proj-card {
     color: var(--off_white);
 }
 
 .proj-featured {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 2rem;
-    align-items: center;
+    position: relative;
+    display: block;
     background: var(--dark_gray);
     border-radius: 10px;
     padding: 1.5rem;
     margin: 0 auto 1.75rem;
     max-width: 900px;
     text-align: left;
+}
+
+.proj-featured-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 0 0 2.5rem;
 }
 
 .proj-featured-image {
@@ -69,17 +75,12 @@
 }
 
 .proj-card {
-    display: block;
+    position: relative;
     background: var(--dark_gray);
     border-radius: 8px;
     overflow: hidden;
     text-align: left;
     color: var(--off_white);
-    transition: transform .2s ease;
-}
-
-.proj-card:hover {
-    transform: translateY(-3px);
 }
 
 .proj-card-image {
@@ -99,13 +100,14 @@
 }
 
 .proj-card-body {
-    padding: .9rem 1.1rem 1.1rem;
+    padding: .9rem 1.1rem 3.25rem;
 }
 
 .proj-card-body h3 {
     font-family: Merriweather, Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-size: 1.05rem;
     margin: 0 0 .4rem;
+    color: var(--off_white);
 }
 
 .proj-card-body p {
@@ -125,10 +127,59 @@
     padding: .2rem .5rem;
 }
 
+.proj-card-actions {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+}
+
+.proj-website-link,
+.proj-github-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    color: var(--off_white);
+}
+
+.proj-website-icon {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: currentColor;
+    -webkit-mask: url('../images/svg/web.svg') center / contain no-repeat;
+    mask: url('../images/svg/web.svg') center / contain no-repeat;
+}
+
+.proj-github-link svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.proj-website-link:hover,
+.proj-github-link:hover {
+    color: var(--lighter_red);
+}
+
+.proj-website-link:focus-visible,
+.proj-github-link:focus-visible {
+    outline: 2px solid var(--lighter_red);
+    outline-offset: 2px;
+}
+
 @media (max-width: 650px) {
     .proj-featured {
-        grid-template-columns: 1fr;
         padding: 1rem;
+    }
+
+    .proj-featured-content {
+        grid-template-columns: 1fr;
     }
 
     .proj-grid {

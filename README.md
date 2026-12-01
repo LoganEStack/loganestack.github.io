@@ -23,7 +23,7 @@ You juse need [Node.js](https://nodejs.org/en) for this app to run. Download it 
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/LoganEStack/portfolio.git
+   git clone https://github.com/LoganEStack/loganestack.github.io.git
    ```
 2. Install NPM packages
    ```sh
