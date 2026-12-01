@@ -1,7 +1,7 @@
 <!-- INTRODUCTION -->
 # Portfolio
 
-A personal website that's all about me.
+A personal website to host my stuff.
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project

@@ -31,12 +31,8 @@ import nachopus from '../assets/images/art/nachopus.jpg';
 import nachopus_small from '../assets/images/art/nachopus_small.jpg';
 import six_shooter from '../assets/images/art/six_shooter.png';
 import six_shooter_small from '../assets/images/art/six_shooter_small.jpg';
-import space_ollie from '../assets/images/art/space_ollie.png';
-import space_ollie_small from '../assets/images/art/space_ollie_small.png';
 import spiderman from '../assets/images/art/spiderman_wolverine.jpg';
 import spiderman_small from '../assets/images/art/spiderman_wolverine_small.jpg';
-import trex from '../assets/images/art/trex_moped.png';
-import trex_small from '../assets/images/art/trex_moped_small.jpg';
 import toys from '../assets/images/art/toys.jpg';
 import toys_small from '../assets/images/art/toys_small.jpg';
 import tucan from '../assets/images/art/tucan.jpg';
@@ -71,45 +67,72 @@ import shot_glasses from '../assets/images/art/shot_glasses.jpg';
 import shot_glasses_small from '../assets/images/art/shot_glasses_small.png';
 import large_abstract from '../assets/images/art/large_abstract.png';
 import large_abstract_small from '../assets/images/art/large_abstract_small.png';
-import hobbit_hole from '../assets/images/art/hobbit_hole.png';
-import hobbit_hole_small from '../assets/images/art/hobbit_hole_small.png';
+import cityscape from '../assets/images/art/cityscape.jpg';
+import cityscape_small from '../assets/images/art/cityscape_small.jpg';
+import astronaut from '../assets/images/art/astronaut.jpg';
+import astronaut_small from '../assets/images/art/astronaut_small.jpg';
+import brooklyn_bridge from '../assets/images/art/brooklyn_bridge.jpg';
+import brooklyn_bridge_small from '../assets/images/art/brooklyn_bridge_small.jpg';
+import cherry_bomb from '../assets/images/art/cherry_bomb.png';
+import cherry_bomb_small from '../assets/images/art/cherry_bomb_small.png';
+import giraffe from '../assets/images/art/giraffe.png';
+import giraffe_small from '../assets/images/art/giraffe_small.png';
+import octopus from '../assets/images/art/octopus.png';
+import octopus_small from '../assets/images/art/octopus_small.png';
+import trex from '../assets/images/art/trex.png';
+import trex_small from '../assets/images/art/trex_small.png';
+import hobbit_hole from '../assets/images/art/hobbit_hole.jpg';
+import hobbit_hole_small from '../assets/images/art/hobbit_hole_small.jpg';
+import water_works from '../assets/images/art/water_works.jpg';
+import water_works_small from '../assets/images/art/water_works_small.jpg';
+import kgb_bar from '../assets/images/art/kgb_bar.png';
+import kgb_bar_small from '../assets/images/art/kgb_bar_small.png';
 
 
 const artworks = [
-  { title: 'Hobbit Hole', src: hobbit_hole, small: hobbit_hole_small },
-  { title: 'Bill Murray - Abstract', src: bill_murray, small: bill_murray_small },
-  { title: 'A Cup of Tea', src: bird_with_arms, small: bird_with_arms_small },
-  { title: 'Two Piece Abstract', src: two_piece_abstract, small: two_piece_abstract_small },
-  { title: 'Three Piece Abstract', src: three_piece_abstract, small: three_piece_abstract_small },
-  { title: 'Chaplin', src: chaplin, small: chaplin_small },
-  { title: 'Dog Tags', src: dog_tags, small: dog_tags_small },
-  { title: 'Loki', src: loki, small: loki_small },
-  { title: 'Spiderman & Wolverine', src: spiderman, small: spiderman_small },
-  { title: 'Fireball on Wood', src: fireball, small: fireball_small },
-  { title: 'Flower - Watercolor', src: flower, small: flower_small },
-  { title: 'Ape', src: gorilla, small: gorilla_small },
-  { title: 'Space Ollie', src: space_ollie, small: space_ollie_small },
-  { title: 'Nachopus', src: nachopus, small: nachopus_small },
-  { title: 'Six Shooter', src: six_shooter, small: six_shooter_small },
-  { title: 'Abstract', src: large_abstract, small: large_abstract_small },
-  { title: 'Porto Rico', src: porto_rico, small: porto_rico_small },
-  { title: 'Veniero\'s', src: venieros, small: venieros_small },
-  { title: 'Smalls', src: smalls, small: smalls_small },
-  { title: 'The Strand', src: the_strand, small: the_strand_small },
-  { title: 'Seagrass', src: seagrass, small: seagrass_small },
-  { title: 'Dragonball', src: dragonball, small: dragonball_small },
-  { title: 'Follow Your Dreams', src: trex, small: trex_small },
-  { title: 'Toys', src: toys, small: toys_small },
-  { title: 'Tucan Bam', src: tucan, small: tucan_small },
-  { title: 'Yoshi', src: yoshi, small: yoshi_small },
-  { title: 'Black Bowl', src: black_bowl, small: black_bowl_small },
-  { title: 'Green Mug', src: green_mug, small: green_mug_small },
-  { title: 'Orange Bowl', src: orange_bowl, small: orange_bowl_small },
-  { title: 'Layered Orange Vase', src: orange_vase, small: orange_vase_small },
-  { title: 'Red Bowl', src: red_bowl, small: red_bowl_small },
-  { title: 'White Mug', src: white_mug, small: white_mug_small },
-  { title: 'Pink Mug', src: pink_mug, small: pink_mug_small },
-  { title: 'Shot Glasses', src: shot_glasses, small: shot_glasses_small },
+  { title: 'Water Works, Philidelphia, Watercolor', src: water_works, small: water_works_small },
+  { title: 'Hobbit Hole, Watercolor', src: hobbit_hole, small: hobbit_hole_small },
+  { title: 'Ape, Pen & Ink', src: gorilla, small: gorilla_small },
+  { title: 'Astronaut Ollie, Pen & Ink', src: astronaut, small: astronaut_small },
+  { title: 'Three Piece Abstract, Acrylic', src: three_piece_abstract, small: three_piece_abstract_small },
+  { title: 'Nachopus, Digital', src: nachopus, small: nachopus_small },
+  { title: 'Abstract, Acrylic', src: large_abstract, small: large_abstract_small },
+  { title: 'Bloom, Watercolor', src: flower, small: flower_small },
+  { title: 'Cherry Bomb, Pen & Ink', src: cherry_bomb, small: cherry_bomb_small },
+  { title: 'A Long Neck, Pen & Ink', src: giraffe, small: giraffe_small },
+  { title: 'Octopus, Pen & Ink', src: octopus, small: octopus_small },
+  { title: 'Layered Orange Vase, Pottery', src: orange_vase, small: orange_vase_small },
+  { title: 'Two Piece Abstract, Acrylic', src: two_piece_abstract, small: two_piece_abstract_small },
+  { title: 'Pink Mug, Pottery', src: pink_mug, small: pink_mug_small },
+
+  { title: 'Brooklyn Bridge, Pen & Ink and Watercolor', src: brooklyn_bridge, small: brooklyn_bridge_small },
+  { title: 'Spiderman & Wolverine, Acrylic', src: spiderman, small: spiderman_small },
+  { title: 'A Cup of Tea, Acrylic', src: bird_with_arms, small: bird_with_arms_small },
+  { title: 'Veniero\'s, Pen & Ink and Marker', src: venieros, small: venieros_small },
+  { title: 'The Strand, Pen & Ink and Marker', src: the_strand, small: the_strand_small },
+  { title: 'Porto Rico, Pen & Ink and Marker', src: porto_rico, small: porto_rico_small },
+  { title: 'KGB Bar, Pen & Ink and Marker', src: kgb_bar, small: kgb_bar_small },
+  { title: 'Smalls, Pen & Ink and Marker', src: smalls, small: smalls_small },
+  { title: 'Seagrass, Pen & Ink and Marker', src: seagrass, small: seagrass_small },
+  { title: 'Chaplin, Pen & Ink', src: chaplin, small: chaplin_small },
+  { title: 'Dog Tags, Pen & Ink', src: dog_tags, small: dog_tags_small },
+  { title: 'Loki, Acrylic', src: loki, small: loki_small },
+  { title: 'Fireball, Acrylic on Wood', src: fireball, small: fireball_small },
+  
+  { title: 'Cityscape, Watercolor', src: cityscape, small: cityscape_small },
+  { title: 'Follow Your Dreams, Pen & Ink', src: trex, small: trex_small },
+  { title: 'Bill Murray, Acrylic', src: bill_murray, small: bill_murray_small },
+  { title: 'Six Shooter, Pen & Ink', src: six_shooter, small: six_shooter_small },
+  { title: 'Black Bowl, Pottery', src: black_bowl, small: black_bowl_small },
+  { title: 'Green Mug, Pottery', src: green_mug, small: green_mug_small },
+  { title: 'Orange Bowl, Pottery', src: orange_bowl, small: orange_bowl_small },
+  { title: 'Dragonball, Acrylic', src: dragonball, small: dragonball_small },
+  { title: 'Some Toys, Pastels', src: toys, small: toys_small },
+  { title: 'Tucan Bam, Digital', src: tucan, small: tucan_small },
+  { title: 'Yoshi, Acrylic', src: yoshi, small: yoshi_small },
+  { title: 'White Mug, Pottery', src: white_mug, small: white_mug_small },
+  { title: 'Shot Glasses, Pottery', src: shot_glasses, small: shot_glasses_small },
+  { title: 'Red Bowl, Pottery', src: red_bowl, small: red_bowl_small },
 ];
 
 export default function Art() {
