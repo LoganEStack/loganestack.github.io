@@ -6,7 +6,7 @@ import { ReactComponent as GithubIcon } from '../assets/images/svg/github.svg';
 
 const featured = {
   title: 'stream stack',
-  url: 'https://loganstack.com/streamstack/',
+  // url: 'https://loganstack.com/streamstack/',
   githubUrl: 'https://github.com/LoganEStack/streamstack',
   image: require('../assets/images/projects/streamstack.png'),
   description: 'A full upload-to-playback video streaming platform: FastAPI backend, FFmpeg transcoding into adaptive-bitrate HLS, and a React frontend with real-time upload and rendition tracking.',
@@ -28,7 +28,7 @@ const projects = [
     githubUrl: 'https://github.com/LoganEStack/connect4',
     image: require('../assets/images/projects/connect4_wide.png'),
     description: 'A game of connect 4 versus an artificial intelligence using the Minimax algorithm.',
-    tags: ['Python', 'Minimax']
+    tags: ['Python']
   },
   {
     title: 'picture book',
